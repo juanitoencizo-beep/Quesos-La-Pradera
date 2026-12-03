@@ -1,0 +1,230 @@
+{
+  "titulo": "Glosario ilustrado de Seguridad y Salud en el Trabajo (SST)",
+  "subtitulo": "Aplicado al entorno de desarrollo de software – Quesos La Pradera S.A.S.",
+  "objetivo": "comprender términos clave de SST y relacionarlos con situaciones observables del área de tecnología. Las definiciones son educativas; la aplicación normativa debe verificarse con los documentos vigentes y responsables SST.",
+  "categorias": [
+    "Fundamentos",
+    "Identificación y control",
+    "Eventos y reportes",
+    "Ergonomía y salud",
+    "Participación y respuesta"
+  ],
+  "terminos": [
+    {
+      "id": 1,
+      "termino": "Seguridad y Salud en el Trabajo (SST)",
+      "definicion": "Disciplina orientada a prevenir lesiones y enfermedades relacionadas con el trabajo y promover el bienestar físico, mental y social.",
+      "ejemplo": "En Quesos La Pradera, SST revisa que el personal de TI tenga estaciones adecuadas, pausas y procedimientos seguros para atender equipos.",
+      "categoria": "Fundamentos"
+    },
+    {
+      "id": 2,
+      "termino": "Sistema de Gestión de SST (SG-SST)",
+      "definicion": "Proceso organizado y de mejora continua para planear, implementar, evaluar y mejorar acciones de prevención de riesgos laborales.",
+      "ejemplo": "La empresa programa revisiones de puestos, registra hallazgos, asigna responsables y verifica las correcciones.",
+      "categoria": "Fundamentos"
+    },
+    {
+      "id": 3,
+      "termino": "Peligro",
+      "definicion": "Fuente, situación o acto con potencial de causar daño a la salud, los equipos o las instalaciones.",
+      "ejemplo": "Un cable que atraviesa el paso junto a la estación de desarrollo puede causar tropiezos; se canaliza y se despeja la ruta.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 4,
+      "termino": "Riesgo",
+      "definicion": "Combinación de la probabilidad de que ocurra una exposición o evento peligroso y la severidad del daño que podría causar.",
+      "ejemplo": "Trabajar muchas horas con la muñeca doblada aumenta la posibilidad de molestias; se ajustan teclado, mouse y pausas.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 5,
+      "termino": "Identificación de peligros",
+      "definicion": "Proceso sistemático para reconocer fuentes, situaciones o actos que podrían causar daño en el lugar de trabajo.",
+      "ejemplo": "En un recorrido por TI se detectan reflejos en pantallas, silla sin ajuste y cables en el piso, y se registran.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 6,
+      "termino": "Evaluación y valoración del riesgo",
+      "definicion": "Proceso para estimar el nivel de riesgo y determinar si es aceptable o requiere medidas adicionales.",
+      "ejemplo": "Se revisan reflejos y tiempo de exposición, y se prioriza reubicar pantallas y ajustar iluminación.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 7,
+      "termino": "Matriz de peligros y riesgos (IPER)",
+      "definicion": "Herramienta documentada que registra peligros, consecuencias, valoración, controles y responsables.",
+      "ejemplo": "La matriz de TI registra postura prolongada, fatiga visual, carga de trabajo y riesgo eléctrico del rack, con controles.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 8,
+      "termino": "Accidente de trabajo",
+      "definicion": "Suceso repentino relacionado con el trabajo que causa lesión, perturbación funcional, invalidez o muerte, conforme a la definición legal aplicable.",
+      "ejemplo": "Un técnico tropieza con un cable al visitar el rack y se lesiona; se activa la atención y el reporte correspondiente.",
+      "categoria": "Eventos y reportes"
+    },
+    {
+      "id": 9,
+      "termino": "Incidente de trabajo",
+      "definicion": "Evento relacionado con el trabajo que pudo ocasionar lesión o daño, aunque no produzca consecuencias personales.",
+      "ejemplo": "Una persona casi tropieza con una caja de equipos en el pasillo; se reporta el casi-accidente y se retira el obstáculo.",
+      "categoria": "Eventos y reportes"
+    },
+    {
+      "id": 10,
+      "termino": "ATEL (Accidente de Trabajo y Enfermedad Laboral)",
+      "definicion": "Sigla usada para referirse conjuntamente a accidentes de trabajo y enfermedades laborales, que requieren gestión y seguimiento conforme a la normativa.",
+      "ejemplo": "TI registra una lesión ocurrida al mover equipo y orienta el reporte de una molestia posiblemente relacionada con el trabajo.",
+      "categoria": "Eventos y reportes"
+    },
+    {
+      "id": 11,
+      "termino": "Enfermedad laboral",
+      "definicion": "Enfermedad contraída como resultado de exposición a factores de riesgo inherentes a la actividad laboral o al entorno, según la normativa.",
+      "ejemplo": "Ante síntomas persistentes que la persona relaciona con su trabajo, se informa por los canales de salud ocupacional; TI no diagnostica.",
+      "categoria": "Eventos y reportes"
+    },
+    {
+      "id": 12,
+      "termino": "Acto subestándar (acto inseguro)",
+      "definicion": "Acción que se aparta de un procedimiento o práctica segura y puede aumentar la probabilidad de un evento no deseado.",
+      "ejemplo": "Un desarrollador conecta varios equipos a una regleta sobrecargada; se detiene esa práctica y se solicita una conexión adecuada.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 13,
+      "termino": "Condición insegura (condición subestándar)",
+      "definicion": "Estado del ambiente, equipo o instalación que no cumple condiciones seguras y puede favorecer un accidente o afectar la salud.",
+      "ejemplo": "Una UPS con ventilación bloqueada o cables deteriorados se reporta y se restringe hasta revisión autorizada.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 14,
+      "termino": "Ergonomía",
+      "definicion": "Disciplina que adapta tareas, herramientas, equipos y entorno a las capacidades y necesidades de las personas.",
+      "ejemplo": "Se ajustan silla, monitor, teclado y mouse para que el desarrollador trabaje con espalda apoyada y hombros relajados.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 15,
+      "termino": "Ergonomía cognitiva",
+      "definicion": "Área que estudia atención, memoria, percepción y toma de decisiones en relación con las tareas y sistemas.",
+      "ejemplo": "El equipo reduce alertas innecesarias y organiza tickets por prioridad para disminuir interrupciones y errores.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 16,
+      "termino": "Riesgo biomecánico",
+      "definicion": "Riesgo asociado a posturas, movimientos, fuerza, repetición o duración que puede afectar músculos, tendones y articulaciones.",
+      "ejemplo": "Un programador se encorva y usa el mouse repetidamente; se ajusta el mobiliario y se alternan tareas y pausas.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 17,
+      "termino": "Síndrome visual informático / fatiga visual digital",
+      "definicion": "Conjunto de molestias oculares y visuales vinculadas al uso prolongado de pantallas, como sequedad, visión borrosa, irritación o dolor de cabeza.",
+      "ejemplo": "Después de revisar código por horas, una persona presenta ojos secos; ajusta brillo/reflejos y realiza descansos visuales, y consulta si persiste.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 18,
+      "termino": "Síndrome del túnel carpiano",
+      "definicion": "Afección por compresión del nervio mediano al pasar por la muñeca; puede producir hormigueo, adormecimiento o dolor. No se atribuye automáticamente al trabajo.",
+      "ejemplo": "Una persona programadora reporta hormigueo en dedos; se remite a valoración de salud y se revisan repetición y postura, sin asumir diagnóstico.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 19,
+      "termino": "Riesgo psicosocial",
+      "definicion": "Factores de la organización, contenido y relaciones del trabajo que pueden afectar la salud, como demandas excesivas, poca autonomía o falta de apoyo.",
+      "ejemplo": "Un sprint con prioridades cambiantes y jornadas extensas genera tensión; se revisan carga, plazos y distribución.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 20,
+      "termino": "Estrés laboral",
+      "definicion": "Respuesta de tensión que puede aparecer cuando las exigencias del trabajo superan o se perciben superiores a los recursos para afrontarlas.",
+      "ejemplo": "Un técnico recibe varias solicitudes urgentes; se priorizan tickets, redistribuyen tareas y acuerdan tiempos realistas.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 21,
+      "termino": "Pausa activa",
+      "definicion": "Descanso breve que incluye movimiento o cambio de actividad para interrumpir la permanencia en una postura y favorecer bienestar.",
+      "ejemplo": "El equipo se levanta, camina un momento, moviliza suavemente hombros y cuello y descansa la vista de la pantalla.",
+      "categoria": "Ergonomía y salud"
+    },
+    {
+      "id": 22,
+      "termino": "COPASST",
+      "definicion": "Comité Paritario de Seguridad y Salud en el Trabajo que promueve la participación y apoya la vigilancia de las acciones SST, de acuerdo con requisitos aplicables.",
+      "ejemplo": "Una desarrolladora comunica reflejos en varias estaciones; el COPASST apoya la revisión y seguimiento de ajustes.",
+      "categoria": "Participación y respuesta"
+    },
+    {
+      "id": 23,
+      "termino": "Comité de Convivencia Laboral",
+      "definicion": "Instancia preventiva para promover relaciones laborales respetuosas y gestionar situaciones de convivencia según sus procedimientos.",
+      "ejemplo": "Ante conflictos reiterados, una colaboradora es orientada al canal formal del comité para una gestión preventiva y confidencial.",
+      "categoria": "Participación y respuesta"
+    },
+    {
+      "id": 24,
+      "termino": "Plan de prevención, preparación y respuesta ante emergencias",
+      "definicion": "Procedimientos para prevenir, preparar y responder a emergencias, con roles, rutas, alarmas, comunicación y evacuación.",
+      "ejemplo": "Al activarse la alarma en la oficina, el personal sigue la ruta señalizada y se dirige al punto de encuentro.",
+      "categoria": "Participación y respuesta"
+    },
+    {
+      "id": 25,
+      "termino": "Jerarquía de controles",
+      "definicion": "Orden de preferencia para controlar riesgos: eliminación, sustitución, ingeniería, controles administrativos y EPP.",
+      "ejemplo": "Para cables en el paso se prioriza reubicarlos o canalizarlos antes de depender solo de avisos o cuidado personal.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 26,
+      "termino": "Elemento de Protección Personal (EPP)",
+      "definicion": "Equipo o elemento usado por el trabajador para protegerse de riesgos; no sustituye controles más efectivos cuando estos son posibles.",
+      "ejemplo": "Si una intervención autorizada requiere EPP según evaluación, el técnico usa el elemento indicado y recibe capacitación.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 27,
+      "termino": "Capacitación en SST",
+      "definicion": "Formación para conocer peligros, medidas preventivas, procedimientos y responsabilidades SST relacionados con el trabajo.",
+      "ejemplo": "El equipo TI recibe inducción en ergonomía, reporte de incidentes, evacuación y manejo seguro de equipos.",
+      "categoria": "Participación y respuesta"
+    },
+    {
+      "id": 28,
+      "termino": "Inspección de seguridad",
+      "definicion": "Revisión planificada de áreas, equipos y prácticas para detectar peligros y condiciones subestándar, documentando seguimiento.",
+      "ejemplo": "Mensualmente se revisan estaciones, cables, sillas, iluminación y el cuarto de comunicaciones.",
+      "categoria": "Participación y respuesta"
+    },
+    {
+      "id": 29,
+      "termino": "Bloqueo y etiquetado (LOTO)",
+      "definicion": "Procedimiento para aislar, bloquear y etiquetar energías peligrosas antes de mantenimiento, con verificación y personal autorizado.",
+      "ejemplo": "Antes del mantenimiento autorizado de un equipo del rack, personal competente aplica el aislamiento y bloqueo; programadores no manipulan equipos energizados.",
+      "categoria": "Identificación y control"
+    },
+    {
+      "id": 30,
+      "termino": "Mejora continua",
+      "definicion": "Proceso recurrente de revisar resultados, implementar acciones y verificar su efectividad para mejorar el SG-SST.",
+      "ejemplo": "Tras la lista QA, TI ajusta monitores y organiza cables, y luego verifica si los hallazgos se solucionaron.",
+      "categoria": "Participación y respuesta"
+    }
+  ],
+  "referencias": [
+    "Decreto 1072 de 2015, Decreto Único Reglamentario del Sector Trabajo, capítulo del SG-SST (Gestor Normativo de Función Pública).",
+    "Fondo de Riesgos Laborales: página de preguntas sobre SG-SST y glosario.",
+    "Instituto Nacional de Salud: procedimiento de inspecciones de Seguridad y Salud en el Trabajo y definiciones de condiciones subestándar."
+  ],
+  "nota": "ejemplos y aplicación en Quesos La Pradera son ficticios, creados para la actividad académica."
+}
